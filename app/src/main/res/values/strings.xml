@@ -1,0 +1,145 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">Chemistry Lab</string>
+
+    <!-- Navigation -->
+    <string name="nav_periodic_table">Periodic Table</string>
+    <string name="nav_titration">Titration Lab</string>
+    <string name="nav_reaction_mixer">Reaction Mixer</string>
+    <string name="nav_flame_test">Flame Test</string>
+    <string name="nav_molecule_viewer">Molecule Viewer</string>
+
+    <!-- Periodic Table -->
+    <string name="periodic_table_title">Periodic Table</string>
+    <string name="element_properties">Properties</string>
+    <string name="electron_configuration">Electron Configuration</string>
+    <string name="uses">Uses</string>
+    <string name="atomic_number">Atomic Number</string>
+    <string name="atomic_mass">Atomic Mass</string>
+    <string name="symbol">Symbol</string>
+    <string name="name">Name</string>
+    <string name="category">Category</string>
+    <string name="period">Period</string>
+    <string name="group">Group</string>
+    <string name="block">Block</string>
+    <string name="density">Density</string>
+    <string name="melting_point">Melting Point</string>
+    <string name="boiling_point">Boiling Point</string>
+    <string name="electronegativity">Electronegativity</string>
+    <string name="oxidation_states">Oxidation States</string>
+    <string name="discovered_by">Discovered By</string>
+    <string name="discovery_year">Discovery Year</string>
+    <string name="phase_at_stp">Phase at STP</string>
+    <string name="close">Close</string>
+
+    <!-- Categories -->
+    <string name="cat_alkali_metal">Alkali Metal</string>
+    <string name="cat_alkaline_earth">Alkaline Earth Metal</string>
+    <string name="cat_transition_metal">Transition Metal</string>
+    <string name="cat_post_transition">Post-Transition Metal</string>
+    <string name="cat_metalloid">Metalloid</string>
+    <string name="cat_nonmetal">Nonmetal</string>
+    <string name="cat_halogen">Halogen</string>
+    <string name="cat_noble_gas">Noble Gas</string>
+    <string name="cat_lanthanide">Lanthanide</string>
+    <string name="cat_actinide">Actinide</string>
+    <string name="cat_unknown">Unknown</string>
+
+    <!-- Titration Lab -->
+    <string name="titration_title">Virtual Titration Lab</string>
+    <string name="titration_subtitle">NaOH + HCl with Phenolphthalein</string>
+    <string name="add_drop">Add Drop</string>
+    <string name="add_drops">Add 5 Drops</string>
+    <string name="reset">Reset</string>
+    <string name="volume_naoh">NaOH Volume: %1$.1f mL</string>
+    <string name="current_ph">Current pH: %1$.2f</string>
+    <string name="endpoint_reached">Endpoint Reached!</string>
+    <string name="endpoint_volume">Endpoint at %1$.1f mL</string>
+    <string name="phenolphthalein_colorless">Colourless</string>
+    <string name="phenolphthalein_pink">Pink</string>
+    <string name="indicator">Indicator: Phenolphthalein</string>
+    <string name="concentration_naoh">[NaOH] = 0.1 M</string>
+    <string name="concentration_hcl">[HCl] = 0.1 M, 25.0 mL</string>
+    <string name="ph_curve">pH Curve</string>
+    <string name="burette">Burette</string>
+    <string name="flask">Erlenmeyer Flask</string>
+    <string name="drop_count">Drops: %1$d</string>
+
+    <!-- Reaction Mixer -->
+    <string name="reaction_mixer_title">Reaction Mixer</string>
+    <string name="select_first_chemical">Select First Chemical</string>
+    <string name="select_second_chemical">Select Second Chemical</string>
+    <string name="mix">Mix</string>
+    <string name="balanced_equation">Balanced Equation</string>
+    <string name="reactants">Reactants</string>
+    <string name="products">Products</string>
+    <string name="reaction_type">Reaction Type</string>
+    <string name="observation">Observation</string>
+    <string name="no_reaction">No visible reaction</string>
+    <string name="select_both_chemicals">Please select both chemicals</string>
+
+    <!-- Flame Test -->
+    <string name="flame_test_title">Flame Test</string>
+    <string name="select_metal_salt">Select a Metal Salt</string>
+    <string name="flame_color">Flame Colour</string>
+    <string name="metal_ion">Metal Ion</string>
+    <string name="salt_formula">Salt Formula</string>
+    <string name="test_flame">Test Flame</string>
+    <string name="flame_colors_description">Characteristic flame colours for metal identification</string>
+
+    <!-- Molecule Viewer -->
+    <string name="molecule_viewer_title">Molecule Viewer</string>
+    <string name="select_molecule">Select a Molecule</string>
+    <string name="molecular_formula">Molecular Formula</string>
+    <string name="molecular_weight">Molecular Weight</string>
+    <string name="bond_type">Bond Type</string>
+    <string name="geometry">Geometry</string>
+    <string name="description">Description</string>
+    <string name="ball_and_stick">Ball-and-Stick Model</string>
+    <string name="space_filling">Space-Filling Model</string>
+    <string name="rotate_instruction">Drag to rotate, pinch to zoom</string>
+
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="error">Error</string>
+    <string name="retry">Retry</string>
+    <string name="done">Done</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <!-- Chemical States -->
+    <string name="state_solid">Solid</string>
+    <string name="state_liquid">Liquid</string>
+    <string name="state_gas">Gas</string>
+    <string name="state_aqueous">Aqueous</string>
+
+    <!-- Reaction Types -->
+    <string name="rxn_synthesis">Synthesis</string>
+    <string name="rxn_decomposition">Decomposition</string>
+    <string name="rxn_single_displacement">Single Displacement</string>
+    <string name="rxn_double_displacement">Double Displacement</string>
+    <string name="rxn_combustion">Combustion</string>
+    <string name="rxn_acid_base">Acid-Base</string>
+    <string name="rxn_redox">Redox</string>
+    <string name="rxn_precipitation">Precipitation</string>
+    <string name="rxn_none">No Reaction</string>
+
+    <!-- Heat Changes -->
+    <string name="heat_exothermic">Exothermic</string>
+    <string name="heat_endothermic">Endothermic</string>
+    <string name="heat_neutral">Neutral</string>
+
+    <!-- Bond Types -->
+    <string name="bond_covalent">Covalent</string>
+    <string name="bond_ionic">Ionic</string>
+    <string name="bond_metallic">Metallic</string>
+    <string name="bond_hydrogen">Hydrogen Bond</string>
+    <string name="bond_vdw">Van der Waals</string>
+
+    <!-- Additional strings -->
+    <string name="state_solid">Solid</string>
+    <string name="state_liquid">Liquid</string>
+    <string name="state_gas">Gas</string>
+    <string name="state_aqueous">Aqueous</string>
+</resources>

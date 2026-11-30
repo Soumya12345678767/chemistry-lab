@@ -1,0 +1,145 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">রসায়ন ল্যাব</string>
+
+    <!-- Navigation -->
+    <string name="nav_periodic_table">পরিভ্রমণ সারণি</string>
+    <string name="nav_titration">টাইট্রেশন ল্যাব</string>
+    <string name="nav_reaction_mixer">অভিক্রিয়া মিক্সার</string>
+    <string name="nav_flame_test">জ্বালা পরীক্ষা</string>
+    <string name="nav_molecule_viewer">আণবিক দর্শক</string>
+
+    <!-- Periodic Table -->
+    <string name="periodic_table_title">পরিভ্রমণ সারণি</string>
+    <string name="element_properties">গুণাবলী</string>
+    <string name="electron_configuration">ইলেকট্রন বিন্যাস</string>
+    <string name="uses">ব্যবহার</string>
+    <string name="atomic_number">পরমাণু সংখ্যা</string>
+    <string name="atomic_mass">পরমাণু ভর</string>
+    <string name="symbol">চিহ্ন</string>
+    <string name="name">নাম</string>
+    <string name="category">বিভাগ</string>
+    <string name="period">আবৃত্ত</string>
+    <string name="group">গ্রুপ</string>
+    <string name="block">ব্লক</string>
+    <string name="density">ঘনত্ব</string>
+    <string name="melting_point">गलনাংক</string>
+    <string name="boiling_point">क्वथनांक</string>
+    <string name="electronegativity">विद्युतऋणात्मकता</string>
+    <string name="oxidation_states">অক্সিয়েশন অবস্থা</string>
+    <string name="discovered_by">আবিষ্কারক</string>
+    <string name="discovery_year">আবিষ্কারের বছর</string>
+    <string name="phase_at_stp">STP-এ अवस्था</string>
+    <string name="close">বন্ধ</string>
+
+    <!-- Categories -->
+    <string name="cat_alkali_metal">ক্ষার ধাতু</string>
+    <string name="cat_alkaline_earth">ক্ষারীয় মৃৎপিংড় ধাতু</string>
+    <string name="cat_transition_metal">সঙ্ক্রমণ ধাতু</string>
+    <string name="cat_post_transition">পর-সঙ্ক্রমণ ধাতু</string>
+    <string name="cat_metalloid">উপধাতু</string>
+    <string name="cat_nonmetal">অধাতু</string>
+    <string name="cat_halogen">হ্যালೋಜেন</string>
+    <string name="cat_noble_gas">নিঃসঙ্গ গ্যাস</string>
+    <string name="cat_lanthanide">ল্যánথানাইড</string>
+    <string name="cat_actinide">অ্যাক্টিনাইড</string>
+    <string name="cat_unknown">অজানা</string>
+
+    <!-- Titration Lab -->
+    <string name="titration_title">ভার্চুয়াল টাইট্রেশন ল্যাব</string>
+    <string name="titration_subtitle">NaOH + HCl ফিনলফথ্যালিন সহ</string>
+    <string name="add_drop">বিন্দু যোগ করুন</string>
+    <string name="add_drops">৫ বিন্দু যোগ করুন</string>
+    <string name="reset">রিসেট</string>
+    <string name="volume_naoh">NaOH আয়তন: %1$.1f mL</string>
+    <string name="current_ph">বর্তমান pH: %1$.2f</string>
+    <string name="endpoint_reached">সমাপ্তি বিন্দু পৌঁছেছে!</string>
+    <string name="endpoint_volume">সমাপ্তি বিন্দু %1$.1f mL-এ</string>
+    <string name="phenolphthalein_colorless">বর্ণহীন</string>
+    <string name="phenolphthalein_pink">গোলাপী</string>
+    <string name="indicator">সংकेতক: ফিনলফথ্যালিন</string>
+    <string name="concentration_naoh">[NaOH] = 0.1 M</string>
+    <string name="concentration_hcl">[HCl] = 0.1 M, 25.0 mL</string>
+    <string name="ph_curve">pH বক্ররেখা</string>
+    <string name="burette">বিউরেট</string>
+    <string name="flask">এర్లেনমাইয়ার ফ্লাস্ক</string>
+    <string name="drop_count">বিন্দু: %1$d</string>
+
+    <!-- Reaction Mixer -->
+    <string name="reaction_mixer_title">অভিক্রিয়া মিক্সার</string>
+    <string name="select_first_chemical">প্রথম রসায়ন বেছে নিন</string>
+    <string name="select_second_chemical">দ্বিতীয় রসায়ন বেছে নিন</string>
+    <string name="mix">মিশান</string>
+    <string name="balanced_equation">সাম্যাবস্থা সমীকরণ</string>
+    <string name="reactants">প্রতিক্রিয়াশীল</string>
+    <string name="products">পণ্য</string>
+    <string name="reaction_type">অভিক্রিয়ার ধরন</string>
+    <string name="observation">পর্যবেক্ষণ</string>
+    <string name="no_reaction">কোন দৃষ্টগোচর অভিক্রিয়া নেই</string>
+    <string name="select_both_chemicals">দুইটি রসায়ন বেছে নিন</string>
+
+    <!-- Flame Test -->
+    <string name="flame_test_title">জ্বালা পরীক্ষা</string>
+    <string name="select_metal_salt">একটি ধাতব লবন বেছে নিন</string>
+    <string name="flame_color">জ্বালার রং</string>
+    <string name="metal_ion">ধাতব আয়ন</string>
+    <string name="salt_formula">লবনের সূত্র</string>
+    <string name="test_flame">জ্বালা পরীক্ষা করুন</string>
+    <string name="flame_colors_description">ধাতু চিনতে বৈশিষ্ট্যমূলক জ্বালার রং</string>
+
+    <!-- Molecule Viewer -->
+    <string name="molecule_viewer_title">আণবিক দর্শক</string>
+    <string name="select_molecule">একটি আণবিক বেছে নিন</string>
+    <string name="molecular_formula">আণবিক সূত্র</string>
+    <string name="molecular_weight">আণবিক ভর</string>
+    <string name="bond_type">বন্ধনের ধরন</string>
+    <string name="geometry">জ্যামিতি</string>
+    <string name="description">বিবরণ</string>
+    <string name="ball_and_stick">বল-এন্ড-স্টিক মডেল</string>
+    <string name="space_filling">স্পেস-ফিলিং মডেল</string>
+    <string name="rotate_instruction">ঘোরাতে টেনে আনুন, জুম করতে চিমটি করুন</string>
+
+    <!-- Common -->
+    <string name="loading">লোড হচ্ছে…</string>
+    <string name="error">ত্রুটি</string>
+    <string name="retry">পুনরায় চেষ্টা করুন</string>
+    <string name="done">হয়েছে</string>
+    <string name="back">পেছনে</string>
+    <string name="next">আগে</string>
+    <string name="previous">পূর্বের</string>
+
+    <!-- Chemical States -->
+    <string name="state_solid">কঠোর</string>
+    <string name="state_liquid">দ্রব</string>
+    <string name="state_gas">গ্যাস</string>
+    <string name="state_aqueous">জলীয়</string>
+
+    <!-- Reaction Types -->
+    <string name="rxn_synthesis">সংশ্লেষণ</string>
+    <string name="rxn_decomposition">অপघটন</string>
+    <string name="rxn_single_displacement">একক বিস্থাপন</string>
+    <string name="rxn_double_displacement">দ্বিক বিস্থাপন</string>
+    <string name="rxn_combustion">দহন</string>
+    <string name="rxn_acid_base">অম্ল-ক্ষার</string>
+    <string name="rxn_redox">রেডক্স</string>
+    <string name="rxn_precipitation": अवক্ষেপণ</string>
+    <string name="rxn_none">অভিক্রিয়া নেই</string>
+
+    <!-- Heat Changes -->
+    <string name="heat_exothermic": ঊষ্মা নির্গম</string>
+    <string name="heat_endothermic">ঊষ্মা শোষণ</string>
+    <string name="heat_neutral">উদাসীন</string>
+
+    <!-- Bond Types -->
+    <string name="bond_covalent">সহসंযোজন</string>
+    <string name="bond_ionic">আয়নিক</string>
+    <string name="bond_metallic">ধাতব</string>
+    <string name="bond_hydrogen">হাইড্রোজেন বন্ধন</string>
+    <string name="bond_vdw">ভান ডার ওয়ালস</string>
+
+    <!-- Additional strings -->
+    <string name="state_solid">কঠোর</string>
+    <string name="state_liquid">দ্রব</string>
+    <string name="state_gas">গ্যাস</string>
+    <string name="state_aqueous">জলীয়</string>
+</resources>

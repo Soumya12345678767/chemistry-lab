@@ -17,7 +17,5 @@
         <item name="android:windowLightNavigationBar">false</item>
         <!-- Window background. -->
         <item name="android:windowBackground">@color/md_sys_color_background</item>
-        <!-- Custom attributes. -->
-        <item name="android:fontFamily">@font/bangla_font</item>
     </style>
 </resources>

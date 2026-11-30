@@ -63,6 +63,8 @@ dependencies {
     val materialVersion = "1.1.2"
     implementation("androidx.compose.material3:material3:$materialVersion")
     implementation("androidx.compose.material3:material3-window-size-class:$materialVersion")
+    // View-based Material library — needed by the XML themes (Theme.Material3.*)
+    implementation("com.google.android.material:material:1.11.0")
 
     // Compose
     val composeBom = platform("androidx.compose:compose-bom:2024.04.01")

@@ -122,11 +122,11 @@
     <string name="rxn_combustion">দহন</string>
     <string name="rxn_acid_base">অম্ল-ক্ষার</string>
     <string name="rxn_redox">রেডক্স</string>
-    <string name="rxn_precipitation": अवক্ষেপণ</string>
+    <string name="rxn_precipitation">অধঃক্ষেপণ</string>
     <string name="rxn_none">অভিক্রিয়া নেই</string>
 
     <!-- Heat Changes -->
-    <string name="heat_exothermic": ঊষ্মা নির্গম</string>
+    <string name="heat_exothermic">ঊষ্মা নির্গম</string>
     <string name="heat_endothermic">ঊষ্মা শোষণ</string>
     <string name="heat_neutral">উদাসীন</string>
 
@@ -137,9 +137,4 @@
     <string name="bond_hydrogen">হাইড্রোজেন বন্ধন</string>
     <string name="bond_vdw">ভান ডার ওয়ালস</string>
 
-    <!-- Additional strings -->
-    <string name="state_solid">কঠোর</string>
-    <string name="state_liquid">দ্রব</string>
-    <string name="state_gas">গ্যাস</string>
-    <string name="state_aqueous">জলীয়</string>
 </resources>

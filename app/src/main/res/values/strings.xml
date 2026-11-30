@@ -137,9 +137,4 @@
     <string name="bond_hydrogen">Hydrogen Bond</string>
     <string name="bond_vdw">Van der Waals</string>
 
-    <!-- Additional strings -->
-    <string name="state_solid">Solid</string>
-    <string name="state_liquid">Liquid</string>
-    <string name="state_gas">Gas</string>
-    <string name="state_aqueous">Aqueous</string>
 </resources>
